@@ -8,4 +8,21 @@ Lab 5/IMDB Dataset.csv
 Lab 4/DL_LAB4/model_data
 Lab 4/DL_LAB4/model_data/yolo_v2.h5
 
+Lab 4/DL_LAB4/yolov8n.pt
+
 Lab 4/DL_LAB4
+
+# macOS
+.DS_Store
+
+# Large datasets
+Lab 5/IMDB Dataset.csv
+
+# Trained models
+*.h5
+*.keras
+*.pt
+*.pth
+
+# ZIP files
+*.zip
